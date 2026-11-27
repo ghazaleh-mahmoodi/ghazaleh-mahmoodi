@@ -1,5 +1,28 @@
-### Hi there 👋
-<h2 align="left">Status: </h2>
+# Hi, I'm Ghazaleh Mahmoudi 👋
+
+**AI Researcher · Data Scientist · PhD Student**
+
+I'm a **PhD student in Artificial Intelligence at IUST** and a **Data Scientist at JobVision**, interested in building and evaluating reliable AI systems.
+
+### 🔬 Research Interests
+
+Medical AI · LLMs · Multimodal AI · Multi-Agent Systems · Robustness & Reliability · Clinical Reasoning
+
+### 💼 Data Science @ JobVision
+
+Working on production ML systems for **job search and recruitment**, including:
+
+- 🔎 Semantic Search & Ranking using multilingual embeddings and Learning-to-Rank
+- 🎯 Candidate–Job Matching & Recommendation Systems
+- 🤖 LLM-based recruitment applications and evaluation
+- 📊 Model evaluation, A/B testing, and behavioral data analysis
+
+
+### 🛠️ Tech
+
+`Python` · `SQL` · `PyTorch` · `Transformers` · `Scikit-learn` · `XGBoost` · `FastAPI` · `Git`
+
+### 📊 GitHub Stats
 
 
 <img height="137px" src="https://github-readme-stats.vercel.app/api?username=ghazaleh-mahmoodi&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&theme=tokyonight" /><!-- wi*quL3fcV --><img height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghazaleh-mahmoodi&hide=html&hide_border=true&layout=compact&langs_count=7&exclude_repo=comp426,Redventures-Movie-Quotes&theme=tokyonight" /></a>
@@ -27,3 +50,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### 🤝 Let's Connect
+
+Open to research collaborations in **Medical AI, LLMs, multimodal and reliable AI systems**.
+
