@@ -3,6 +3,20 @@
 **AI Researcher · Data Scientist · PhD Student**
 
 I'm a **PhD student in Artificial Intelligence at IUST** and a **Data Scientist at JobVision**, interested in building and evaluating reliable AI systems.
+<p align="left">
+  <a href="https://scholar.google.com/citations?user=YqMMIacAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ghazaleh-mahmoudi/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://aclanthology.org/people/g/ghazaleh-mahmoudi/">
+    <img src="https://img.shields.io/badge/ACL%20Anthology-2C3E50?style=flat&logo=academia&logoColor=white" alt="ACL Anthology"/>
+  </a>
+  <a href="https://dblp.org/pid/359/4285.html">
+    <img src="https://img.shields.io/badge/DBLP-004F9F?style=flat&logo=dblp&logoColor=white" alt="DBLP"/>
+  </a>
+</p>
 
 ### 🔬 Research Interests
 
@@ -51,7 +65,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### 🤝 Let's Connect
-
-Open to research collaborations in **Medical AI, LLMs, multimodal and reliable AI systems**.
 
